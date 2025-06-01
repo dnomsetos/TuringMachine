@@ -26,3 +26,6 @@ if __name__ == "__main__":
         pass
     res = tm.get_result()
     print(res)
+    
+    # for factorial.json
+    # print(len(res[3]))
